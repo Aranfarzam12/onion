@@ -1,0 +1,224 @@
+[
+  {
+    "ContainingType": "task.Presentation.Controllers.CategoriessController",
+    "Method": "Add",
+    "RelativePath": "api/Categoriess/adddata",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "cate",
+        "Type": "task.Domain.Models.Categories",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "task.Presentation.Controllers.CategoriessController",
+    "Method": "Delete",
+    "RelativePath": "api/Categoriess/deletedata",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "task.Presentation.Controllers.CategoriessController",
+    "Method": "GetAll",
+    "RelativePath": "api/Categoriess/getalldata",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "task.Presentation.Controllers.CategoriessController",
+    "Method": "GetById",
+    "RelativePath": "api/Categoriess/getbyid",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "task.Presentation.Controllers.CategoriessController",
+    "Method": "Update",
+    "RelativePath": "api/Categoriess/updatedata",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "cate",
+        "Type": "task.Domain.Models.Categories",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "task.Presentation.Controllers.ToDossController",
+    "Method": "Add",
+    "RelativePath": "api/ToDoss/AddData",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "todo",
+        "Type": "task.Domain.Models.ToDos",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "task.Presentation.Controllers.ToDossController",
+    "Method": "Delete",
+    "RelativePath": "api/ToDoss/DeleteData",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "task.Presentation.Controllers.ToDossController",
+    "Method": "GetAll",
+    "RelativePath": "api/ToDoss/getalldata",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "task.Presentation.Controllers.ToDossController",
+    "Method": "GetById",
+    "RelativePath": "api/ToDoss/GetById",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "task.Presentation.Controllers.ToDossController",
+    "Method": "Update",
+    "RelativePath": "api/ToDoss/UpdateData",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "todo",
+        "Type": "task.Domain.Models.ToDos",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "task.Presentation.Controllers.UserssController",
+    "Method": "Add",
+    "RelativePath": "api/Userss/AddData",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "user",
+        "Type": "task.Domain.Models.Users",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "task.Presentation.Controllers.UserssController",
+    "Method": "Delete",
+    "RelativePath": "api/Userss/deletedata",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "task.Presentation.Controllers.UserssController",
+    "Method": "GetAll",
+    "RelativePath": "api/Userss/GetAll",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "task.Presentation.Controllers.UserssController",
+    "Method": "GetById",
+    "RelativePath": "api/Userss/GetDataById",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "task.Presentation.Controllers.UserssController",
+    "Method": "Update",
+    "RelativePath": "api/Userss/updatedata",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "user",
+        "Type": "task.Domain.Models.Users",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]
